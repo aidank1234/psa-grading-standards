@@ -353,6 +353,43 @@ def run_all_models():
         "did_p910_pval": float(did_p910.pvalues["is_en:post_100M"]),
     }
 
+    # Local Interrupted-Slope / Discontinuity Spec around Cert #100,000,000 (65M-150M window)
+    rd_sub = en_all_nm[en_all_nm["cert_num"].between(65e6, 150e6)].copy()
+    rd_sub["c_centered_10M"] = (rd_sub["cert_num"] - 100e6) / 10e6
+    rd_sub["post_100M"] = (rd_sub["cert_num"] >= 100e6).astype(int)
+    rd_mod_p7 = smf.ols("y_p7 ~ post_100M + c_centered_10M + post_100M:c_centered_10M + C(era_bucket)", data=rd_sub).fit(cov_type="HC3")
+    rd_mod_p910 = smf.ols("y_p9_10 ~ post_100M + c_centered_10M + post_100M:c_centered_10M + C(era_bucket)", data=rd_sub).fit(cov_type="HC3")
+    print(
+        f"\n=== LOCAL RDiT / INTERRUPTED-SLOPE SPEC AT CERT 100M (65M-150M, N = {len(rd_sub)}) ===\n"
+        f"  Level jump in P(PSA 9/10 | NM+): {rd_mod_p910.params['post_100M']:+.2f} pp "
+        f"(SE={rd_mod_p910.bse['post_100M']:.2f}, p={rd_mod_p910.pvalues['post_100M']:.4f})"
+    )
+    results["rdit_cert_100M"] = {
+        "n_window_65_150M": int(len(rd_sub)),
+        "jump_p7_pp": float(rd_mod_p7.params["post_100M"]),
+        "jump_p7_se": float(rd_mod_p7.bse["post_100M"]),
+        "jump_p7_pval": float(rd_mod_p7.pvalues["post_100M"]),
+        "jump_p910_pp": float(rd_mod_p910.params["post_100M"]),
+        "jump_p910_se": float(rd_mod_p910.bse["post_100M"]),
+        "jump_p910_pval": float(rd_mod_p910.pvalues["post_100M"]),
+    }
+
+    # Cross-Grader CGC English Lv.X Robustness Check
+    cgc_lvx = df[(df["grader"] == "CGC") & df["is_lvx_2007_2010"] & (~df["is_jp"]) & df["grade_num"].between(7, 10) & df["sold_yr_int"].notna()]
+    cgc_pre = cgc_lvx[cgc_lvx["sold_yr_int"].between(2020, 2024)]
+    cgc_post = cgc_lvx[cgc_lvx["sold_yr_int"].between(2025, 2026)]
+    print(
+        f"\n=== CROSS-GRADER CGC ENGLISH LV.X ROBUSTNESS CHECK (NM+ 7-10) ===\n"
+        f"  2020-2024: n={len(cgc_pre)}, mean={cgc_pre['grade_num'].mean():.2f}, 9+={(cgc_pre['grade_num']>=9).mean()*100:.1f}%\n"
+        f"  2025-2026: n={len(cgc_post)}, mean={cgc_post['grade_num'].mean():.2f}, 9+={(cgc_post['grade_num']>=9).mean()*100:.1f}%"
+    )
+    results["cgc_cross_grader_lvx"] = {
+        "n_2020_2024": int(len(cgc_pre)),
+        "mean_2020_2024": round(float(cgc_pre["grade_num"].mean()), 3),
+        "n_2025_2026": int(len(cgc_post)),
+        "mean_2025_2026": round(float(cgc_post["grade_num"].mean()), 3),
+    }
+
     lr_dev = (cent_df["left_right_pct_left_share"] - 50.0).abs()
     tb_dev = (cent_df["top_bottom_pct_top_share"] - 50.0).abs()
     worst_ratio = 50.0 + np.maximum(lr_dev, tb_dev)
