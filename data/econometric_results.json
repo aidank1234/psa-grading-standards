@@ -1,0 +1,831 @@
+{
+  "sample_overview": {
+    "total_slabs_harvested": 10187,
+    "valid_grade_slabs": 9814,
+    "psa_slabs_total": 7310,
+    "psa_cert_slabs": 5028,
+    "cgc_slabs_total": 2522,
+    "bgs_slabs_total": 193,
+    "psa_census_sets_count": 84,
+    "psa_census_total_official_slabs": 10037279,
+    "english_lvx_official_cards": 68,
+    "english_lvx_official_pop": 43269,
+    "centering_raw_cards_n": 320,
+    "subgrade_slabs_n": 3156
+  },
+  "macro_era_census": [
+    {
+      "era_name": "1999-2003 WOTC / E-Card",
+      "n_sets": 14,
+      "total_pop": 3040673,
+      "psa10": 338542,
+      "psa9": 879027,
+      "psa8": 698079,
+      "psa7": 408913,
+      "nm_plus_pop": 2324561,
+      "holo_total_pop": 1705251,
+      "holo_psa10": 58647,
+      "holo_psa9": 353159,
+      "holo_psa8": 431177,
+      "holo_psa7": 293921,
+      "holo_nm_pop": 1136904,
+      "all_gem_rate": 11.13,
+      "holo_gem_rate": 3.44,
+      "holo_p9_10_nm": 36.22,
+      "holo_p7_nm": 25.85
+    },
+    {
+      "era_name": "2004-2006 EX Era",
+      "n_sets": 9,
+      "total_pop": 344271,
+      "psa10": 38765,
+      "psa9": 114081,
+      "psa8": 80786,
+      "psa7": 40419,
+      "nm_plus_pop": 274051,
+      "holo_total_pop": 187992,
+      "holo_psa10": 13899,
+      "holo_psa9": 52768,
+      "holo_psa8": 44261,
+      "holo_psa7": 25274,
+      "holo_nm_pop": 136202,
+      "all_gem_rate": 11.26,
+      "holo_gem_rate": 7.39,
+      "holo_p9_10_nm": 48.95,
+      "holo_p7_nm": 18.56
+    },
+    {
+      "era_name": "2007-2009 DP & Platinum (Lv.X Era)",
+      "n_sets": 18,
+      "total_pop": 193591,
+      "psa10": 11727,
+      "psa9": 55606,
+      "psa8": 55428,
+      "psa7": 30488,
+      "nm_plus_pop": 153249,
+      "holo_total_pop": 131031,
+      "holo_psa10": 7322,
+      "holo_psa9": 36281,
+      "holo_psa8": 36040,
+      "holo_psa7": 21361,
+      "holo_nm_pop": 101004,
+      "all_gem_rate": 6.06,
+      "holo_gem_rate": 5.59,
+      "holo_p9_10_nm": 43.17,
+      "holo_p7_nm": 21.15
+    },
+    {
+      "era_name": "2010-2011 HGSS (Prime Era)",
+      "n_sets": 7,
+      "total_pop": 110141,
+      "psa10": 7285,
+      "psa9": 32277,
+      "psa8": 33253,
+      "psa7": 18702,
+      "nm_plus_pop": 91517,
+      "holo_total_pop": 87366,
+      "holo_psa10": 5633,
+      "holo_psa9": 24731,
+      "holo_psa8": 26119,
+      "holo_psa7": 15153,
+      "holo_nm_pop": 71636,
+      "all_gem_rate": 6.61,
+      "holo_gem_rate": 6.45,
+      "holo_p9_10_nm": 42.39,
+      "holo_p7_nm": 21.15
+    },
+    {
+      "era_name": "2012-2016 BW & XY",
+      "n_sets": 9,
+      "total_pop": 598008,
+      "psa10": 118933,
+      "psa9": 252569,
+      "psa8": 128123,
+      "psa7": 46572,
+      "nm_plus_pop": 546197,
+      "holo_total_pop": 429882,
+      "holo_psa10": 90908,
+      "holo_psa9": 171730,
+      "holo_psa8": 90037,
+      "holo_psa7": 35580,
+      "holo_nm_pop": 388255,
+      "all_gem_rate": 19.89,
+      "holo_gem_rate": 21.15,
+      "holo_p9_10_nm": 67.65,
+      "holo_p7_nm": 9.16
+    },
+    {
+      "era_name": "2017-2019 Sun & Moon",
+      "n_sets": 6,
+      "total_pop": 779205,
+      "psa10": 387942,
+      "psa9": 286966,
+      "psa8": 73637,
+      "psa7": 14704,
+      "nm_plus_pop": 763249,
+      "holo_total_pop": 748223,
+      "holo_psa10": 377332,
+      "holo_psa9": 272814,
+      "holo_psa8": 69510,
+      "holo_psa7": 13690,
+      "holo_nm_pop": 733346,
+      "all_gem_rate": 49.79,
+      "holo_gem_rate": 50.43,
+      "holo_p9_10_nm": 88.65,
+      "holo_p7_nm": 1.87
+    },
+    {
+      "era_name": "2020-2022 Sword & Shield",
+      "n_sets": 9,
+      "total_pop": 1573069,
+      "psa10": 871298,
+      "psa9": 527572,
+      "psa8": 121387,
+      "psa7": 24888,
+      "nm_plus_pop": 1545145,
+      "holo_total_pop": 1518627,
+      "holo_psa10": 849183,
+      "holo_psa9": 503637,
+      "holo_psa8": 115513,
+      "holo_psa7": 23727,
+      "holo_nm_pop": 1492060,
+      "all_gem_rate": 55.39,
+      "holo_gem_rate": 55.92,
+      "holo_p9_10_nm": 90.67,
+      "holo_p7_nm": 1.59
+    },
+    {
+      "era_name": "2023-2025 Scarlet & Violet",
+      "n_sets": 12,
+      "total_pop": 3398321,
+      "psa10": 1301904,
+      "psa9": 1617109,
+      "psa8": 385612,
+      "psa7": 54645,
+      "nm_plus_pop": 3359270,
+      "holo_total_pop": 3261484,
+      "holo_psa10": 1257187,
+      "holo_psa9": 1547508,
+      "holo_psa8": 368850,
+      "holo_psa7": 52320,
+      "holo_nm_pop": 3225865,
+      "all_gem_rate": 38.31,
+      "holo_gem_rate": 38.55,
+      "holo_p9_10_nm": 86.94,
+      "holo_p7_nm": 1.62
+    }
+  ],
+  "within_set_depletion_elasticity": {
+    "n_cards": 56,
+    "total_nm_slabs": 26400,
+    "beta_ln_pop_on_p7_nm_pp": 3.5678981090064927,
+    "se_ln_pop_on_p7_nm_pp": 1.4714818819321422,
+    "pval_ln_pop_on_p7_nm": 0.019495590697447926,
+    "beta_ln_pop_on_p910_nm_pp": -1.8179543873247157,
+    "se_ln_pop_on_p910_nm_pp": 1.7314291827897992,
+    "pval_ln_pop_on_p910_nm": 0.2994633603397117,
+    "beta_ln_pop_on_mean_nm": -0.047853716004365277,
+    "se_ln_pop_on_mean_nm": 0.03336239068271875,
+    "pval_ln_pop_on_mean_nm": 0.15853876070828873
+  },
+  "high_vs_low_depletion_lvx": [
+    {
+      "high_depletion_card": false,
+      "post_100M": 0,
+      "n": 93,
+      "nm_mean": 8.64516129032258,
+      "p9_10_nm": 58.06451612903226,
+      "p7_nm": 9.67741935483871
+    },
+    {
+      "high_depletion_card": false,
+      "post_100M": 1,
+      "n": 89,
+      "nm_mean": 7.662921348314606,
+      "p9_10_nm": 11.235955056179774,
+      "p7_nm": 47.19101123595505
+    },
+    {
+      "high_depletion_card": true,
+      "post_100M": 0,
+      "n": 223,
+      "nm_mean": 8.708520179372197,
+      "p9_10_nm": 63.22869955156951,
+      "p7_nm": 8.968609865470851
+    },
+    {
+      "high_depletion_card": true,
+      "post_100M": 1,
+      "n": 166,
+      "nm_mean": 7.662650602409639,
+      "p9_10_nm": 12.650602409638553,
+      "p7_nm": 50.0
+    }
+  ],
+  "zero_survivorship_contemporaneous": [
+    {
+      "period": "2017-2021 Contemporaneous (Sold 2017-21)",
+      "n_all": 132,
+      "n_nm": 128,
+      "count_psa10": 25,
+      "count_psa9": 60,
+      "count_psa8": 32,
+      "count_psa7": 11,
+      "nm_mean": 8.7734375,
+      "p9_10_nm": 66.40625,
+      "p8_nm": 25.0,
+      "p7_nm": 8.59375
+    },
+    {
+      "period": "2022-2024 All Sold (Sold 2022-24)",
+      "n_all": 434,
+      "n_nm": 383,
+      "count_psa10": 48,
+      "count_psa9": 158,
+      "count_psa8": 134,
+      "count_psa7": 43,
+      "nm_mean": 8.550913838120104,
+      "p9_10_nm": 53.78590078328982,
+      "p8_nm": 34.9869451697128,
+      "p7_nm": 11.22715404699739
+    },
+    {
+      "period": "2025 Contemporaneous (Cert 100-135M)",
+      "n_all": 166,
+      "n_nm": 133,
+      "count_psa10": 5,
+      "count_psa9": 19,
+      "count_psa8": 57,
+      "count_psa7": 50,
+      "nm_mean": 7.842105263157895,
+      "p9_10_nm": 18.045112781954884,
+      "p8_nm": 42.857142857142854,
+      "p7_nm": 37.59398496240601
+    },
+    {
+      "period": "2026 Contemporaneous (Cert 135M+)",
+      "n_all": 211,
+      "n_nm": 122,
+      "count_psa10": 3,
+      "count_psa9": 4,
+      "count_psa8": 40,
+      "count_psa7": 75,
+      "nm_mean": 7.467213114754099,
+      "p9_10_nm": 5.737704918032787,
+      "p8_nm": 32.78688524590164,
+      "p7_nm": 61.47540983606557
+    }
+  ],
+  "iso_age_matrix": [
+    {
+      "age_band": "0-3 yrs",
+      "period_regime": "P1_Pre2020_<45M",
+      "n": 1,
+      "count_p9_10": 1.0,
+      "count_p7": 0.0,
+      "nm_mean": 10.0,
+      "p9_10_nm": 100.0,
+      "p7_nm": 0.0
+    },
+    {
+      "age_band": "0-3 yrs",
+      "period_regime": "P2_Boom_45_63M",
+      "n": 0,
+      "count_p9_10": NaN,
+      "count_p7": NaN,
+      "nm_mean": NaN,
+      "p9_10_nm": NaN,
+      "p7_nm": NaN
+    },
+    {
+      "age_band": "0-3 yrs",
+      "period_regime": "P3_PostBoom_63_100M",
+      "n": 17,
+      "count_p9_10": 17.0,
+      "count_p7": 0.0,
+      "nm_mean": 9.588235294117647,
+      "p9_10_nm": 100.0,
+      "p7_nm": 0.0
+    },
+    {
+      "age_band": "0-3 yrs",
+      "period_regime": "P4_Rule2025_100_135M",
+      "n": 0,
+      "count_p9_10": NaN,
+      "count_p7": NaN,
+      "nm_mean": NaN,
+      "p9_10_nm": NaN,
+      "p7_nm": NaN
+    },
+    {
+      "age_band": "0-3 yrs",
+      "period_regime": "P5_Current2026_135M+",
+      "n": 0,
+      "count_p9_10": NaN,
+      "count_p7": NaN,
+      "nm_mean": NaN,
+      "p9_10_nm": NaN,
+      "p7_nm": NaN
+    },
+    {
+      "age_band": "4-9 yrs",
+      "period_regime": "P1_Pre2020_<45M",
+      "n": 84,
+      "count_p9_10": 80.0,
+      "count_p7": 1.0,
+      "nm_mean": 9.529761904761905,
+      "p9_10_nm": 95.23809523809523,
+      "p7_nm": 1.1904761904761905
+    },
+    {
+      "age_band": "4-9 yrs",
+      "period_regime": "P2_Boom_45_63M",
+      "n": 0,
+      "count_p9_10": NaN,
+      "count_p7": NaN,
+      "nm_mean": NaN,
+      "p9_10_nm": NaN,
+      "p7_nm": NaN
+    },
+    {
+      "age_band": "4-9 yrs",
+      "period_regime": "P3_PostBoom_63_100M",
+      "n": 8,
+      "count_p9_10": 7.0,
+      "count_p7": 0.0,
+      "nm_mean": 9.125,
+      "p9_10_nm": 87.5,
+      "p7_nm": 0.0
+    },
+    {
+      "age_band": "4-9 yrs",
+      "period_regime": "P4_Rule2025_100_135M",
+      "n": 30,
+      "count_p9_10": 25.0,
+      "count_p7": 0.0,
+      "nm_mean": 9.133333333333333,
+      "p9_10_nm": 83.33333333333334,
+      "p7_nm": 0.0
+    },
+    {
+      "age_band": "4-9 yrs",
+      "period_regime": "P5_Current2026_135M+",
+      "n": 38,
+      "count_p9_10": 37.0,
+      "count_p7": 0.0,
+      "nm_mean": 9.552631578947368,
+      "p9_10_nm": 97.36842105263158,
+      "p7_nm": 0.0
+    },
+    {
+      "age_band": "10-15 yrs",
+      "period_regime": "P1_Pre2020_<45M",
+      "n": 782,
+      "count_p9_10": 701.0,
+      "count_p7": 10.0,
+      "nm_mean": 9.37084398976982,
+      "p9_10_nm": 89.64194373401536,
+      "p7_nm": 1.278772378516624
+    },
+    {
+      "age_band": "10-15 yrs",
+      "period_regime": "P2_Boom_45_63M",
+      "n": 158,
+      "count_p9_10": 107.0,
+      "count_p7": 15.0,
+      "nm_mean": 8.778481012658228,
+      "p9_10_nm": 67.72151898734177,
+      "p7_nm": 9.49367088607595
+    },
+    {
+      "age_band": "10-15 yrs",
+      "period_regime": "P3_PostBoom_63_100M",
+      "n": 103,
+      "count_p9_10": 60.0,
+      "count_p7": 11.0,
+      "nm_mean": 8.631067961165048,
+      "p9_10_nm": 58.252427184466015,
+      "p7_nm": 10.679611650485436
+    },
+    {
+      "age_band": "10-15 yrs",
+      "period_regime": "P4_Rule2025_100_135M",
+      "n": 1,
+      "count_p9_10": 0.0,
+      "count_p7": 0.0,
+      "nm_mean": 8.0,
+      "p9_10_nm": 0.0,
+      "p7_nm": 0.0
+    },
+    {
+      "age_band": "10-15 yrs",
+      "period_regime": "P5_Current2026_135M+",
+      "n": 2,
+      "count_p9_10": 1.0,
+      "count_p7": 1.0,
+      "nm_mean": 8.0,
+      "p9_10_nm": 50.0,
+      "p7_nm": 50.0
+    },
+    {
+      "age_band": "16-20 yrs",
+      "period_regime": "P1_Pre2020_<45M",
+      "n": 834,
+      "count_p9_10": 599.0,
+      "count_p7": 56.0,
+      "nm_mean": 8.912470023980815,
+      "p9_10_nm": 71.82254196642685,
+      "p7_nm": 6.71462829736211
+    },
+    {
+      "age_band": "16-20 yrs",
+      "period_regime": "P2_Boom_45_63M",
+      "n": 143,
+      "count_p9_10": 101.0,
+      "count_p7": 9.0,
+      "nm_mean": 8.909090909090908,
+      "p9_10_nm": 70.62937062937063,
+      "p7_nm": 6.293706293706294
+    },
+    {
+      "age_band": "16-20 yrs",
+      "period_regime": "P3_PostBoom_63_100M",
+      "n": 220,
+      "count_p9_10": 155.0,
+      "count_p7": 11.0,
+      "nm_mean": 8.986363636363636,
+      "p9_10_nm": 70.45454545454545,
+      "p7_nm": 5.0
+    },
+    {
+      "age_band": "16-20 yrs",
+      "period_regime": "P4_Rule2025_100_135M",
+      "n": 142,
+      "count_p9_10": 28.0,
+      "count_p7": 51.0,
+      "nm_mean": 7.880281690140845,
+      "p9_10_nm": 19.718309859154928,
+      "p7_nm": 35.91549295774648
+    },
+    {
+      "age_band": "16-20 yrs",
+      "period_regime": "P5_Current2026_135M+",
+      "n": 125,
+      "count_p9_10": 8.0,
+      "count_p7": 76.0,
+      "nm_mean": 7.488,
+      "p9_10_nm": 6.4,
+      "p7_nm": 60.8
+    },
+    {
+      "age_band": "21+ yrs",
+      "period_regime": "P1_Pre2020_<45M",
+      "n": 99,
+      "count_p9_10": 71.0,
+      "count_p7": 6.0,
+      "nm_mean": 8.858585858585858,
+      "p9_10_nm": 71.71717171717171,
+      "p7_nm": 6.0606060606060606
+    },
+    {
+      "age_band": "21+ yrs",
+      "period_regime": "P2_Boom_45_63M",
+      "n": 100,
+      "count_p9_10": 57.0,
+      "count_p7": 15.0,
+      "nm_mean": 8.665,
+      "p9_10_nm": 56.99999999999999,
+      "p7_nm": 15.0
+    },
+    {
+      "age_band": "21+ yrs",
+      "period_regime": "P3_PostBoom_63_100M",
+      "n": 137,
+      "count_p9_10": 94.0,
+      "count_p7": 3.0,
+      "nm_mean": 8.963503649635037,
+      "p9_10_nm": 68.61313868613139,
+      "p7_nm": 2.18978102189781
+    },
+    {
+      "age_band": "21+ yrs",
+      "period_regime": "P4_Rule2025_100_135M",
+      "n": 85,
+      "count_p9_10": 44.0,
+      "count_p7": 10.0,
+      "nm_mean": 8.488235294117647,
+      "p9_10_nm": 51.76470588235295,
+      "p7_nm": 11.76470588235294
+    },
+    {
+      "age_band": "21+ yrs",
+      "period_regime": "P5_Current2026_135M+",
+      "n": 154,
+      "count_p9_10": 50.0,
+      "count_p7": 37.0,
+      "nm_mean": 8.168831168831169,
+      "p9_10_nm": 32.467532467532465,
+      "p7_nm": 24.025974025974026
+    }
+  ],
+  "apc_regression_p7_nm": {
+    "Intercept": {
+      "coef": -19.019999079740185,
+      "se": 6.7902522594881365,
+      "t_or_z": -2.801074003276272,
+      "pval": 0.005093283761593033
+    },
+    "C(period_regime, Treatment('P2_Boom_45_63M'))[T.P1_Pre2020_<45M]": {
+      "coef": -2.645051912492535,
+      "se": 1.6726192696145206,
+      "t_or_z": -1.5813831399312561,
+      "pval": 0.11379046011033447
+    },
+    "C(period_regime, Treatment('P2_Boom_45_63M'))[T.P3_PostBoom_63_100M]": {
+      "coef": -6.592481254649347,
+      "se": 1.984820204576867,
+      "t_or_z": -3.3214500937906175,
+      "pval": 0.0008955099579715526
+    },
+    "C(period_regime, Treatment('P2_Boom_45_63M'))[T.P4_Rule2025_100_135M]": {
+      "coef": 8.92197149936991,
+      "se": 3.2688766561173503,
+      "t_or_z": 2.729369272062744,
+      "pval": 0.006345560280960817
+    },
+    "C(period_regime, Treatment('P2_Boom_45_63M'))[T.P5_Current2026_135M+]": {
+      "coef": 21.510419610641762,
+      "se": 3.3562460339253666,
+      "t_or_z": 6.409071144728865,
+      "pval": 1.4640886628776013e-10
+    },
+    "C(era_bucket)[T.2_EX_Era_2004_2006]": {
+      "coef": -0.9100963637378721,
+      "se": 1.3732736236926846,
+      "t_or_z": -0.6627203406781053,
+      "pval": 0.507509679992838
+    },
+    "C(era_bucket)[T.3_DPPt_HGSS_2007_2010]": {
+      "coef": 11.596544338887233,
+      "se": 1.8348027712739254,
+      "t_or_z": 6.32032200977962,
+      "pval": 2.610188184088729e-10
+    },
+    "C(era_bucket)[T.4_BW_XY_2011_2016]": {
+      "coef": 11.41576372496232,
+      "se": 13.602603504732214,
+      "t_or_z": 0.839233733526886,
+      "pval": 0.40133816090550756
+    },
+    "C(era_bucket)[T.6_SwordShield_2020_2022]": {
+      "coef": -2.5279318900120935,
+      "se": 4.768484747621629,
+      "t_or_z": -0.5301331604914845,
+      "pval": 0.5960196091595565
+    },
+    "age": {
+      "coef": 2.9965056647721338,
+      "se": 0.749783246309004,
+      "t_or_z": 3.996495893344089,
+      "pval": 6.428699639329979e-05
+    },
+    "age_sq": {
+      "coef": -0.07394001113721897,
+      "se": 0.02404293268837643,
+      "t_or_z": -3.0753324519751835,
+      "pval": 0.0021026803138732104
+    },
+    "resale_lag_capped": {
+      "coef": -1.0941097985409451,
+      "se": 0.23366757775811162,
+      "t_or_z": -4.682334661223507,
+      "pval": 2.8362593439293733e-06
+    },
+    "is_weekly": {
+      "coef": 2.6785355247884253,
+      "se": 1.6812895999587336,
+      "t_or_z": 1.5931434565789073,
+      "pval": 0.11112801242515423
+    },
+    "_meta": {
+      "nobs": 3263,
+      "r2": 0.16822676234505984
+    }
+  },
+  "apc_regression_p910_nm": {
+    "Intercept": {
+      "coef": 121.4694832950097,
+      "se": 10.337566544306563,
+      "t_or_z": 11.750297594157619,
+      "pval": 7.037058353508698e-32
+    },
+    "C(period_regime, Treatment('P2_Boom_45_63M'))[T.P1_Pre2020_<45M]": {
+      "coef": 12.615911932541161,
+      "se": 2.7422247588159046,
+      "t_or_z": 4.600611927225369,
+      "pval": 4.2125159300093215e-06
+    },
+    "C(period_regime, Treatment('P2_Boom_45_63M'))[T.P3_PostBoom_63_100M]": {
+      "coef": 3.728023144641227,
+      "se": 3.3528358909587324,
+      "t_or_z": 1.1119014666641531,
+      "pval": 0.2661805180420056
+    },
+    "C(period_regime, Treatment('P2_Boom_45_63M'))[T.P4_Rule2025_100_135M]": {
+      "coef": -20.123676046629736,
+      "se": 4.247425317416988,
+      "t_or_z": -4.737852826772636,
+      "pval": 2.159945811436787e-06
+    },
+    "C(period_regime, Treatment('P2_Boom_45_63M'))[T.P5_Current2026_135M+]": {
+      "coef": -28.477884254437434,
+      "se": 4.12796097725023,
+      "t_or_z": -6.898777486362646,
+      "pval": 5.245195323600009e-12
+    },
+    "C(era_bucket)[T.2_EX_Era_2004_2006]": {
+      "coef": 1.4569917089032993,
+      "se": 2.4729135849622748,
+      "t_or_z": 0.589180195281885,
+      "pval": 0.555740401112911
+    },
+    "C(era_bucket)[T.3_DPPt_HGSS_2007_2010]": {
+      "coef": -22.09350950375123,
+      "se": 3.1595210210137252,
+      "t_or_z": -6.992676850955901,
+      "pval": 2.696902207434419e-12
+    },
+    "C(era_bucket)[T.4_BW_XY_2011_2016]": {
+      "coef": -25.08865456268767,
+      "se": 16.632371874752366,
+      "t_or_z": -1.5084231372178363,
+      "pval": 0.1314462650281379
+    },
+    "C(era_bucket)[T.6_SwordShield_2020_2022]": {
+      "coef": 2.822726522272074,
+      "se": 8.670583898353367,
+      "t_or_z": 0.3255520683916268,
+      "pval": 0.7447632819402092
+    },
+    "age": {
+      "coef": -5.107018863997197,
+      "se": 0.9687029131143501,
+      "t_or_z": -5.2720176587249945,
+      "pval": 1.349320915038406e-07
+    },
+    "age_sq": {
+      "coef": 0.08525284011965675,
+      "se": 0.029056378802622594,
+      "t_or_z": 2.934049032701967,
+      "pval": 0.0033457135001718243
+    },
+    "resale_lag_capped": {
+      "coef": 0.846710935045049,
+      "se": 0.38925858632563787,
+      "t_or_z": 2.175188845639811,
+      "pval": 0.0296159677136231
+    },
+    "is_weekly": {
+      "coef": 12.5620893490694,
+      "se": 2.342483685717209,
+      "t_or_z": 5.362722236088149,
+      "pval": 8.197701494878642e-08
+    },
+    "_meta": {
+      "nobs": 3263,
+      "r2": 0.23048239092823797
+    }
+  },
+  "ordered_probit_lvx": {
+    "n_obs": 854,
+    "params": {
+      "P1_Pre2020_<45M": 0.6054636298762738,
+      "P3_PostBoom_63_100M": 0.12898784516910267,
+      "P4_Rule2025_100_135M": -0.5092126681590508,
+      "P5_Current2026_135M+": -1.0109076091425435,
+      "resale_lag_capped": 0.17475610649454093,
+      "promo_f": -0.17122563308262223,
+      "weekly_f": 0.01923575930163955,
+      "ln_sp_pop": -0.044739802825370475,
+      "7/8": -1.0255398118627512,
+      "8/9": 0.11872580253748001,
+      "9/10": 0.28209945542506887
+    },
+    "bse": {
+      "P1_Pre2020_<45M": 0.12193325097139539,
+      "P3_PostBoom_63_100M": 0.13072406610184198,
+      "P4_Rule2025_100_135M": 0.15763890566341485,
+      "P5_Current2026_135M+": 0.1808520576682641,
+      "resale_lag_capped": 0.021992917645843206,
+      "promo_f": 0.10492930950284786,
+      "weekly_f": 0.0978517897879638,
+      "ln_sp_pop": 0.044845053670204235,
+      "7/8": 0.35120878636166525,
+      "8/9": 0.0597123114305539,
+      "9/10": 0.0511648694370084
+    },
+    "pvalues": {
+      "P1_Pre2020_<45M": 6.851250110376452e-07,
+      "P3_PostBoom_63_100M": 0.32378069286448763,
+      "P4_Rule2025_100_135M": 0.0012368313417376864,
+      "P5_Current2026_135M+": 2.2747048498728897e-08,
+      "resale_lag_capped": 1.9260336898976686e-15,
+      "promo_f": 0.10271763723470514,
+      "weekly_f": 0.8441557872882204,
+      "ln_sp_pop": 0.31844764594978836,
+      "7/8": 0.0034999890832334356,
+      "8/9": 0.046778865615754804,
+      "9/10": 3.516909211651062e-08
+    },
+    "counterfactual_100_identical_nm_cards": [
+      {
+        "regime": "Pre-2020 (<45M)",
+        "P(PSA 7)": 9.16,
+        "P(PSA 8)": 32.72,
+        "P(PSA 9)": 45.01,
+        "P(PSA 10)": 13.12
+      },
+      {
+        "regime": "2020-21 Boom (45-63M)",
+        "P(PSA 7)": 23.4,
+        "P(PSA 8)": 42.15,
+        "P(PSA 9)": 30.23,
+        "P(PSA 10)": 4.21
+      },
+      {
+        "regime": "2022-24 (63-100M)",
+        "P(PSA 7)": 19.64,
+        "P(PSA 8)": 41.06,
+        "P(PSA 9)": 33.79,
+        "P(PSA 10)": 5.51
+      },
+      {
+        "regime": "2025 (100-135M)",
+        "P(PSA 7)": 41.43,
+        "P(PSA 8)": 40.42,
+        "P(PSA 9)": 16.88,
+        "P(PSA 10)": 1.27
+      },
+      {
+        "regime": "2026 Current (135M+)",
+        "P(PSA 7)": 61.23,
+        "P(PSA 8)": 30.86,
+        "P(PSA 9)": 7.6,
+        "P(PSA 10)": 0.31
+      }
+    ]
+  },
+  "did_english_vs_japanese_lvx": {
+    "n_obs": 1830,
+    "did_p7_pp": 40.45297505039472,
+    "did_p7_se": 3.639414262952279,
+    "did_p7_pval": 1.057619335874569e-28,
+    "did_p910_pp": -46.602190240275824,
+    "did_p910_se": 3.856894349761784,
+    "did_p910_pval": 1.3016486905608106e-33
+  },
+  "centering_mechanics": {
+    "n_measured_cards": 320,
+    "old_60_40_psa10_pass_count": 287,
+    "new_55_45_psa10_pass_count": 154,
+    "downgraded_1_tier_count": 160,
+    "downgraded_1_tier_pct": 50.0
+  },
+  "economic_valuation_impact": {
+    "n_paid_sales": 675,
+    "paid_2024_2026_median_lvx_ladder_usd": {
+      "6": 100.8,
+      "7": 216.0,
+      "8": 317.5,
+      "9": 999.0,
+      "10": 22800.0
+    },
+    "expected_graded_value_by_regime": [
+      {
+        "regime": "Pre-2020 (<45M)",
+        "expected_value_full_usd": 3563.96,
+        "expected_value_capped_at_psa9_usd": 704.31
+      },
+      {
+        "regime": "2020-21 Boom (45-63M)",
+        "expected_value_full_usd": 1447.23,
+        "expected_value_capped_at_psa9_usd": 528.47
+      },
+      {
+        "regime": "2022-24 (63-100M)",
+        "expected_value_full_usd": 1766.51,
+        "expected_value_capped_at_psa9_usd": 565.41
+      },
+      {
+        "regime": "2025 (100-135M)",
+        "expected_value_full_usd": 675.81,
+        "expected_value_capped_at_psa9_usd": 399.14
+      },
+      {
+        "regime": "2026 Current (135M+)",
+        "expected_value_full_usd": 376.78,
+        "expected_value_capped_at_psa9_usd": 309.24
+      }
+    ]
+  }
+}
